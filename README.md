@@ -1,16 +1,63 @@
-## Hi there 👋
+# 👋 Hello, I'm Giovanni Alves
 
-<!--
-**giovanni-alves/giovanni-alves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer with **7+ years of experience in IT**, specialized in **e-commerce platforms and backend development**.
 
-Here are some ideas to get you started:
+I work mainly with **Adobe Commerce (Magento)** building scalable and reliable solutions for large marketplaces and digital platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently interested in:
+
+- Software Architecture
+- Scalable Systems
+- Cloud Computing
+- Performance Optimization
+- Modern Web Development
+
+---
+
+# 🧠 Tech Stack
+
+| Category | Technologies |
+|--------|--------|
+| Backend | PHP, Node.js |
+| Frontend | JavaScript, HTML, CSS |
+| E-commerce | Adobe Commerce (Magento 2) |
+| Database | MySQL, PostgreSQL |
+| Infrastructure | Docker, Linux |
+| Messaging | RabbitMQ |
+| Cache | Redis |
+| Search | ElasticSearch |
+| Tools | Git, Composer, NPM |
+
+---
+
+# 🚀 Projects
+
+Below are some personal and study projects available in this GitHub.
+
+| Project | Description | Tech | Link |
+|------|------|------|------|
+| Project Name | Short description of the project | Tech used | Repository |
+| Example API | REST API example with authentication | Node.js, PostgreSQL | Link |
+| Magento Module | Custom module for Adobe Commerce | PHP, Magento | Link |
+| SaaS Example | SaaS platform architecture example | NestJS, PostgreSQL | Link |
+| Frontend Project | Modern frontend application | Next.js | Link |
+
+---
+
+# 📚 Currently Learning
+
+- Cloud Architecture (AWS)
+- Distributed Systems
+- Advanced Software Architecture
+- System Design
+
+---
+
+# 📫 Contact
+
+- LinkedIn: (add your linkedin here)
+- Email: (add your email here)
+
+---
+
+⭐ This GitHub is a place where I share **projects, experiments and studies related to software engineering.**
