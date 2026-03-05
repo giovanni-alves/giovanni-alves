@@ -1,63 +1,43 @@
-# 👋 Hello, I'm Giovanni Alves
+# Hey, I'm Giovanni 👨‍💻
 
-Software Engineer with **7+ years of experience in IT**, specialized in **e-commerce platforms and backend development**.
+## ✍️ About me
 
-I work mainly with **Adobe Commerce (Magento)** building scalable and reliable solutions for large marketplaces and digital platforms.
-
-Currently interested in:
-
-- Software Architecture
-- Scalable Systems
-- Cloud Computing
-- Performance Optimization
-- Modern Web Development
+- 💻 Software Engineer with **7+ years in IT**
+- 🛒 Specialized in **Adobe Commerce (Magento) and E-commerce platforms**
+- 🧠 Passionate about **Software Architecture and scalable systems**
+- 🚀 Interested in **Cloud, SaaS and modern web development**
+- 🇧🇷 Based in Brazil
+- 📈 Always learning and building side projects
 
 ---
 
-# 🧠 Tech Stack
+## 🚀 Tech Stack
 
-| Category | Technologies |
-|--------|--------|
-| Backend | PHP, Node.js |
-| Frontend | JavaScript, HTML, CSS |
-| E-commerce | Adobe Commerce (Magento 2) |
-| Database | MySQL, PostgreSQL |
-| Infrastructure | Docker, Linux |
-| Messaging | RabbitMQ |
-| Cache | Redis |
-| Search | ElasticSearch |
-| Tools | Git, Composer, NPM |
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Magento](https://img.shields.io/badge/Magento-EE672F?style=for-the-badge&logo=magento&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-D82C20?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![ElasticSearch](https://img.shields.io/badge/ElasticSearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-# 🚀 Projects
+## 🌱 Currently Learning
 
-Below are some personal and study projects available in this GitHub.
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Software Architecture](https://img.shields.io/badge/Architecture-System%20Design-blue?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
+
+---
+
+## 🚀 Projects
 
 | Project | Description | Tech | Link |
-|------|------|------|------|
-| Project Name | Short description of the project | Tech used | Repository |
-| Example API | REST API example with authentication | Node.js, PostgreSQL | Link |
-| Magento Module | Custom module for Adobe Commerce | PHP, Magento | Link |
-| SaaS Example | SaaS platform architecture example | NestJS, PostgreSQL | Link |
-| Frontend Project | Modern frontend application | Next.js | Link |
+|-------|-------------|------|------|
+| Magento Custom Module | Custom module for Adobe Commerce | PHP, Magento | Repository |
 
 ---
 
-# 📚 Currently Learning
-
-- Cloud Architecture (AWS)
-- Distributed Systems
-- Advanced Software Architecture
-- System Design
-
----
-
-# 📫 Contact
-
-- LinkedIn: (add your linkedin here)
-- Email: (add your email here)
-
----
-
-⭐ This GitHub is a place where I share **projects, experiments and studies related to software engineering.**
+⭐ This GitHub contains **personal projects, experiments and studies in software engineering.**
